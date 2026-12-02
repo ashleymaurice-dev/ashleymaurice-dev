@@ -1,4 +1,4 @@
-### Hi, I'm Ashley 👋
+### Hi, I'm Ashley 🌺
 
 Aviation professional based in San Diego, building iOS and Android apps.
 
